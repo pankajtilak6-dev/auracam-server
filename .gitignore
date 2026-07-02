@@ -1,0 +1,13 @@
+# Python / cache
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Local caches (these get rebuilt on cloud)
+wireframe_cache/
+search_cache/
+
+# IDE
+.vscode/
+.idea/

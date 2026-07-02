@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: auracam-ai-server
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false          # You will enter this manually in the Render dashboard
+      - key: PYTHON_ENV
+        value: production
+    healthCheckPath: /health
+    autoDeploy: true
